@@ -1,0 +1,28 @@
+{
+  "mood": [
+    {
+      "date": "2026-05-11",
+      "mood": "sad",
+      "userId": "amritkr.sharma018@gmail.com",
+      "id": 1
+    },
+    {
+      "date": "2026-05-11",
+      "mood": "motivated",
+      "userId": "raju@gmail.com",
+      "id": 2
+    },
+    {
+      "date": "2026-05-11",
+      "mood": "tired",
+      "userId": "amritcleanmind@gmail.com",
+      "id": 3
+    },
+    {
+      "date": "2026-05-12",
+      "mood": "tired",
+      "userId": "raju@gmail.com",
+      "id": 4
+    }
+  ]
+}

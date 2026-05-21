@@ -1,0 +1,22 @@
+{
+  "user": [
+    {
+      "name": "Amrit Mishra",
+      "email": "amritkr.sharma@gmail.com",
+      "password": "Amrit@018",
+      "id": 1
+    },
+    {
+      "name": "Raghav Singh",
+      "email": "raghav@abc.com",
+      "password": "Raghav@123",
+      "id": 2
+    },
+    {
+      "name": "Raju Kumar",
+      "email": "raju@gmail.com",
+      "password": "Raju@12",
+      "id": 3
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+.display-msg{
+font-size: 35px;
+font-weight: 30px;
+font-style: italic;
+text-align: center;
+margin:5px;
+display: flex;
+align-items: center;
+}
+img{
+    margin:10px;
+    width: 70px;
+    height: 70px;
+}
+.log-today-mood-outer-div{
+    margin:10px;
+    padding:5px;
+    display: flex;
+    
+   
+}
+button{
+    background-color: white;
+    color: blue;
+    font-weight: 20px;
+    font-size:15px;
+    cursor: pointer;
+    border:none;
+}
+button:hover{
+    color:rgb(113, 113, 229);
+    
+}

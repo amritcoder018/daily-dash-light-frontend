@@ -1,0 +1,25 @@
+.Mood-Box-Container{
+    margin:15px;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    padding:5px;
+    filter:brightness(0.95);
+  transition: all 0.3s ease;
+}
+.Mood-Box-Container:hover{
+filter:brightness(1.1);
+transform: scale(1.5);
+cursor: pointer;
+}
+.Mood-Box-Container img{
+    width: 50px;
+    height: 50px;
+    margin: auto 0;
+}
+.Mood-Label{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 30px;
+    color:white;
+}

@@ -1,0 +1,48 @@
+.footer {
+  margin-top: 50px;
+  padding: 30px 20px;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+
+  text-align: center;
+}
+
+/* top section */
+.footer-top h2 {
+  margin-bottom: 5px;
+}
+
+.footer-top p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* links */
+.footer-links {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.footer-links span {
+  cursor: pointer;
+}
+
+/* socials */
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* bottom */
+.footer-bottom {
+  font-size: 12px;
+  opacity: 0.7;
+}

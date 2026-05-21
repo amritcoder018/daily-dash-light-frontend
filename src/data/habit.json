@@ -1,0 +1,2266 @@
+{
+  "habits": [
+    {
+      "id": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341",
+      "name": "Wash hand before eating",
+      "desc": "before any meal wash handn1",
+      "priority": "HIGH",
+      "userId": "raju@gmail.com",
+      "habitLogs": [
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-18",
+          "date": "2026-02-18",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 1
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-19",
+          "date": "2026-02-19",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 2
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-20",
+          "date": "2026-02-20",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 3
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-21",
+          "date": "2026-02-21",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 4
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-22",
+          "date": "2026-02-22",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 5
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-23",
+          "date": "2026-02-23",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 6
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-24",
+          "date": "2026-02-24",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 7
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-25",
+          "date": "2026-02-25",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 8
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-26",
+          "date": "2026-02-26",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 9
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-27",
+          "date": "2026-02-27",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 10
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-02-28",
+          "date": "2026-02-28",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 11
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-01",
+          "date": "2026-03-01",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 12
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-02",
+          "date": "2026-03-02",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 13
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-03",
+          "date": "2026-03-03",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 14
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-04",
+          "date": "2026-03-04",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 15
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-05",
+          "date": "2026-03-05",
+          "status": "DONE",
+          "currentStreakDay": 15,
+          "dayCount": 16
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-06",
+          "date": "2026-03-06",
+          "status": "DONE",
+          "currentStreakDay": 16,
+          "dayCount": 17
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-07",
+          "date": "2026-03-07",
+          "status": "DONE",
+          "currentStreakDay": 17,
+          "dayCount": 18
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-08",
+          "date": "2026-03-08",
+          "status": "DONE",
+          "currentStreakDay": 18,
+          "dayCount": 19
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-09",
+          "date": "2026-03-09",
+          "status": "DONE",
+          "currentStreakDay": 19,
+          "dayCount": 20
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-10",
+          "date": "2026-03-10",
+          "status": "DONE",
+          "currentStreakDay": 20,
+          "dayCount": 21
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-11",
+          "date": "2026-03-11",
+          "status": "DONE",
+          "currentStreakDay": 21,
+          "dayCount": 22
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-12",
+          "date": "2026-03-12",
+          "status": "DONE",
+          "currentStreakDay": 22,
+          "dayCount": 23
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-13",
+          "date": "2026-03-13",
+          "status": "DONE",
+          "currentStreakDay": 23,
+          "dayCount": 24
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-14",
+          "date": "2026-03-14",
+          "status": "DONE",
+          "currentStreakDay": 24,
+          "dayCount": 25
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-15",
+          "date": "2026-03-15",
+          "status": "DONE",
+          "currentStreakDay": 25,
+          "dayCount": 26
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-16",
+          "date": "2026-03-16",
+          "status": "DONE",
+          "currentStreakDay": 26,
+          "dayCount": 27
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-17",
+          "date": "2026-03-17",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 28
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-18",
+          "date": "2026-03-18",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 29
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-19",
+          "date": "2026-03-19",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 30
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-20",
+          "date": "2026-03-20",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 31
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-21",
+          "date": "2026-03-21",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 32
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-22",
+          "date": "2026-03-22",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 33
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-23",
+          "date": "2026-03-23",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 34
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-24",
+          "date": "2026-03-24",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 35
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-25",
+          "date": "2026-03-25",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 36
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-26",
+          "date": "2026-03-26",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 37
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-27",
+          "date": "2026-03-27",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 38
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-28",
+          "date": "2026-03-28",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 39
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-29",
+          "date": "2026-03-29",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 40
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-30",
+          "date": "2026-03-30",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 41
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-03-31",
+          "date": "2026-03-31",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 42
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-01",
+          "date": "2026-04-01",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 43
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-02",
+          "date": "2026-04-02",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 44
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-03",
+          "date": "2026-04-03",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 45
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-04",
+          "date": "2026-04-04",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 46
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-05",
+          "date": "2026-04-05",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 47
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-06",
+          "date": "2026-04-06",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 48
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-07",
+          "date": "2026-04-07",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 49
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-08",
+          "date": "2026-04-08",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 50
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-09",
+          "date": "2026-04-09",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 51
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-10",
+          "date": "2026-04-10",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 52
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-11",
+          "date": "2026-04-11",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 53
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-12",
+          "date": "2026-04-12",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 54
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-13",
+          "date": "2026-04-13",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 55
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-14",
+          "date": "2026-04-14",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 56
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-15",
+          "date": "2026-04-15",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 57
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-16",
+          "date": "2026-04-16",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 58
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-17",
+          "date": "2026-04-17",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 59
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-18",
+          "date": "2026-04-18",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 60
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-19",
+          "date": "2026-04-19",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 61
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-20",
+          "date": "2026-04-20",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 62
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-21",
+          "date": "2026-04-21",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 63
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-22",
+          "date": "2026-04-22",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 64
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-23",
+          "date": "2026-04-23",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 65
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-24",
+          "date": "2026-04-24",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 66
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-25",
+          "date": "2026-04-25",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 67
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-26",
+          "date": "2026-04-26",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 68
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-27",
+          "date": "2026-04-27",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 69
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-28",
+          "date": "2026-04-28",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 70
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-29",
+          "date": "2026-04-29",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 71
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-04-30",
+          "date": "2026-04-30",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 72
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-01",
+          "date": "2026-05-01",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 73
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-02",
+          "date": "2026-05-02",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 74
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-03",
+          "date": "2026-05-03",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 75
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-04",
+          "date": "2026-05-04",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 76
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-05",
+          "date": "2026-05-05",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 77
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-06",
+          "date": "2026-05-06",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 78
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-07",
+          "date": "2026-05-07",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 79
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-08",
+          "date": "2026-05-08",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 80
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-09",
+          "date": "2026-05-09",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 81
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-10",
+          "date": "2026-05-10",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 82
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-11",
+          "date": "2026-05-11",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 83
+        },
+        {
+          "habitLogId": "3cecdedd-f3fd-48bf-b00c-d4cc5df07341-2026-05-12",
+          "date": "2026-05-12",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 84
+        }
+      ]
+    },
+    {
+      "id": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0",
+      "name": "Running",
+      "desc": "Run daily in the morning for 15 minutes",
+      "priority": "HIGH",
+      "userId": "raju@gmail.com",
+      "habitLogs": [
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-13",
+          "date": "2025-12-13",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 1
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-14",
+          "date": "2025-12-14",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 2
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-15",
+          "date": "2025-12-15",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 3
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-16",
+          "date": "2025-12-16",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 4
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-17",
+          "date": "2025-12-17",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 5
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-18",
+          "date": "2025-12-18",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 6
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-19",
+          "date": "2025-12-19",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 7
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-20",
+          "date": "2025-12-20",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 8
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-21",
+          "date": "2025-12-21",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 9
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-22",
+          "date": "2025-12-22",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 10
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-23",
+          "date": "2025-12-23",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 11
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-24",
+          "date": "2025-12-24",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 12
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-25",
+          "date": "2025-12-25",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 13
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-26",
+          "date": "2025-12-26",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 14
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-27",
+          "date": "2025-12-27",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 15
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-28",
+          "date": "2025-12-28",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 16
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-29",
+          "date": "2025-12-29",
+          "status": "DONE",
+          "currentStreakDay": 15,
+          "dayCount": 17
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-30",
+          "date": "2025-12-30",
+          "status": "DONE",
+          "currentStreakDay": 16,
+          "dayCount": 18
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2025-12-31",
+          "date": "2025-12-31",
+          "status": "DONE",
+          "currentStreakDay": 17,
+          "dayCount": 19
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-01",
+          "date": "2026-01-01",
+          "status": "DONE",
+          "currentStreakDay": 18,
+          "dayCount": 20
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-02",
+          "date": "2026-01-02",
+          "status": "DONE",
+          "currentStreakDay": 19,
+          "dayCount": 21
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-03",
+          "date": "2026-01-03",
+          "status": "DONE",
+          "currentStreakDay": 20,
+          "dayCount": 22
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-04",
+          "date": "2026-01-04",
+          "status": "DONE",
+          "currentStreakDay": 21,
+          "dayCount": 23
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-05",
+          "date": "2026-01-05",
+          "status": "DONE",
+          "currentStreakDay": 22,
+          "dayCount": 24
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-06",
+          "date": "2026-01-06",
+          "status": "DONE",
+          "currentStreakDay": 23,
+          "dayCount": 25
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-07",
+          "date": "2026-01-07",
+          "status": "DONE",
+          "currentStreakDay": 24,
+          "dayCount": 26
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-08",
+          "date": "2026-01-08",
+          "status": "DONE",
+          "currentStreakDay": 25,
+          "dayCount": 27
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-09",
+          "date": "2026-01-09",
+          "status": "DONE",
+          "currentStreakDay": 26,
+          "dayCount": 28
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-10",
+          "date": "2026-01-10",
+          "status": "DONE",
+          "currentStreakDay": 27,
+          "dayCount": 29
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-11",
+          "date": "2026-01-11",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 30
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-12",
+          "date": "2026-01-12",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 31
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-13",
+          "date": "2026-01-13",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 32
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-14",
+          "date": "2026-01-14",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 33
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-15",
+          "date": "2026-01-15",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 34
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-16",
+          "date": "2026-01-16",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 35
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-17",
+          "date": "2026-01-17",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 36
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-18",
+          "date": "2026-01-18",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 37
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-19",
+          "date": "2026-01-19",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 38
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-20",
+          "date": "2026-01-20",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 39
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-21",
+          "date": "2026-01-21",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 40
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-22",
+          "date": "2026-01-22",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 41
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-23",
+          "date": "2026-01-23",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 42
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-24",
+          "date": "2026-01-24",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 43
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-25",
+          "date": "2026-01-25",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 44
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-26",
+          "date": "2026-01-26",
+          "status": "DONE",
+          "currentStreakDay": 15,
+          "dayCount": 45
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-27",
+          "date": "2026-01-27",
+          "status": "DONE",
+          "currentStreakDay": 16,
+          "dayCount": 46
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-28",
+          "date": "2026-01-28",
+          "status": "DONE",
+          "currentStreakDay": 17,
+          "dayCount": 47
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-29",
+          "date": "2026-01-29",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 48
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-30",
+          "date": "2026-01-30",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 49
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-01-31",
+          "date": "2026-01-31",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 50
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-01",
+          "date": "2026-02-01",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 51
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-02",
+          "date": "2026-02-02",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 52
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-03",
+          "date": "2026-02-03",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 53
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-04",
+          "date": "2026-02-04",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 54
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-05",
+          "date": "2026-02-05",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 55
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-06",
+          "date": "2026-02-06",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 56
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-07",
+          "date": "2026-02-07",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 57
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-08",
+          "date": "2026-02-08",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 58
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-09",
+          "date": "2026-02-09",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 59
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-10",
+          "date": "2026-02-10",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 60
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-11",
+          "date": "2026-02-11",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 61
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-12",
+          "date": "2026-02-12",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 62
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-13",
+          "date": "2026-02-13",
+          "status": "DONE",
+          "currentStreakDay": 15,
+          "dayCount": 63
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-14",
+          "date": "2026-02-14",
+          "status": "DONE",
+          "currentStreakDay": 16,
+          "dayCount": 64
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-15",
+          "date": "2026-02-15",
+          "status": "DONE",
+          "currentStreakDay": 17,
+          "dayCount": 65
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-16",
+          "date": "2026-02-16",
+          "status": "DONE",
+          "currentStreakDay": 18,
+          "dayCount": 66
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-17",
+          "date": "2026-02-17",
+          "status": "DONE",
+          "currentStreakDay": 19,
+          "dayCount": 67
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-18",
+          "date": "2026-02-18",
+          "status": "DONE",
+          "currentStreakDay": 20,
+          "dayCount": 68
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-19",
+          "date": "2026-02-19",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 69
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-20",
+          "date": "2026-02-20",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 70
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-21",
+          "date": "2026-02-21",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 71
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-22",
+          "date": "2026-02-22",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 72
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-23",
+          "date": "2026-02-23",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 73
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-24",
+          "date": "2026-02-24",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 74
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-25",
+          "date": "2026-02-25",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 75
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-26",
+          "date": "2026-02-26",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 76
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-27",
+          "date": "2026-02-27",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 77
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-02-28",
+          "date": "2026-02-28",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 78
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-01",
+          "date": "2026-03-01",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 79
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-02",
+          "date": "2026-03-02",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 80
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-03",
+          "date": "2026-03-03",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 81
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-04",
+          "date": "2026-03-04",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 82
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-05",
+          "date": "2026-03-05",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 83
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-06",
+          "date": "2026-03-06",
+          "status": "DONE",
+          "currentStreakDay": 15,
+          "dayCount": 84
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-07",
+          "date": "2026-03-07",
+          "status": "DONE",
+          "currentStreakDay": 16,
+          "dayCount": 85
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-08",
+          "date": "2026-03-08",
+          "status": "DONE",
+          "currentStreakDay": 17,
+          "dayCount": 86
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-09",
+          "date": "2026-03-09",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 87
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-10",
+          "date": "2026-03-10",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 88
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-11",
+          "date": "2026-03-11",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 89
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-12",
+          "date": "2026-03-12",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 90
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-13",
+          "date": "2026-03-13",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 91
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-14",
+          "date": "2026-03-14",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 92
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-15",
+          "date": "2026-03-15",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 93
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-16",
+          "date": "2026-03-16",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 94
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-17",
+          "date": "2026-03-17",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 95
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-18",
+          "date": "2026-03-18",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 96
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-19",
+          "date": "2026-03-19",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 97
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-20",
+          "date": "2026-03-20",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 98
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-21",
+          "date": "2026-03-21",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 99
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-22",
+          "date": "2026-03-22",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 100
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-23",
+          "date": "2026-03-23",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 101
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-24",
+          "date": "2026-03-24",
+          "status": "DONE",
+          "currentStreakDay": 15,
+          "dayCount": 102
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-25",
+          "date": "2026-03-25",
+          "status": "DONE",
+          "currentStreakDay": 16,
+          "dayCount": 103
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-26",
+          "date": "2026-03-26",
+          "status": "DONE",
+          "currentStreakDay": 17,
+          "dayCount": 104
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-27",
+          "date": "2026-03-27",
+          "status": "DONE",
+          "currentStreakDay": 18,
+          "dayCount": 105
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-28",
+          "date": "2026-03-28",
+          "status": "DONE",
+          "currentStreakDay": 19,
+          "dayCount": 106
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-29",
+          "date": "2026-03-29",
+          "status": "DONE",
+          "currentStreakDay": 20,
+          "dayCount": 107
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-30",
+          "date": "2026-03-30",
+          "status": "DONE",
+          "currentStreakDay": 21,
+          "dayCount": 108
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-03-31",
+          "date": "2026-03-31",
+          "status": "DONE",
+          "currentStreakDay": 22,
+          "dayCount": 109
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-01",
+          "date": "2026-04-01",
+          "status": "DONE",
+          "currentStreakDay": 23,
+          "dayCount": 110
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-02",
+          "date": "2026-04-02",
+          "status": "DONE",
+          "currentStreakDay": 24,
+          "dayCount": 111
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-03",
+          "date": "2026-04-03",
+          "status": "DONE",
+          "currentStreakDay": 25,
+          "dayCount": 112
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-04",
+          "date": "2026-04-04",
+          "status": "DONE",
+          "currentStreakDay": 26,
+          "dayCount": 113
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-05",
+          "date": "2026-04-05",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 114
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-06",
+          "date": "2026-04-06",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 115
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-07",
+          "date": "2026-04-07",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 116
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-08",
+          "date": "2026-04-08",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 117
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-09",
+          "date": "2026-04-09",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 118
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-10",
+          "date": "2026-04-10",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 119
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-11",
+          "date": "2026-04-11",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 120
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-12",
+          "date": "2026-04-12",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 121
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-13",
+          "date": "2026-04-13",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 122
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-14",
+          "date": "2026-04-14",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 123
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-15",
+          "date": "2026-04-15",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 124
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-16",
+          "date": "2026-04-16",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 125
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-17",
+          "date": "2026-04-17",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 126
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-18",
+          "date": "2026-04-18",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 127
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-19",
+          "date": "2026-04-19",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 128
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-20",
+          "date": "2026-04-20",
+          "status": "DONE",
+          "currentStreakDay": 15,
+          "dayCount": 129
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-21",
+          "date": "2026-04-21",
+          "status": "DONE",
+          "currentStreakDay": 16,
+          "dayCount": 130
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-22",
+          "date": "2026-04-22",
+          "status": "DONE",
+          "currentStreakDay": 17,
+          "dayCount": 131
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-23",
+          "date": "2026-04-23",
+          "status": "DONE",
+          "currentStreakDay": 18,
+          "dayCount": 132
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-24",
+          "date": "2026-04-24",
+          "status": "DONE",
+          "currentStreakDay": 19,
+          "dayCount": 133
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-25",
+          "date": "2026-04-25",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 134
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-26",
+          "date": "2026-04-26",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 135
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-27",
+          "date": "2026-04-27",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 136
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-28",
+          "date": "2026-04-28",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 137
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-29",
+          "date": "2026-04-29",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 138
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-04-30",
+          "date": "2026-04-30",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 139
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-01",
+          "date": "2026-05-01",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 140
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-02",
+          "date": "2026-05-02",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 141
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-03",
+          "date": "2026-05-03",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 142
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-04",
+          "date": "2026-05-04",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 143
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-05",
+          "date": "2026-05-05",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 144
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-06",
+          "date": "2026-05-06",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 145
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-07",
+          "date": "2026-05-07",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 146
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-08",
+          "date": "2026-05-08",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 147
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-09",
+          "date": "2026-05-09",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 148
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-10",
+          "date": "2026-05-10",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 149
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-11",
+          "date": "2026-05-11",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 150
+        },
+        {
+          "habitLogId": "0e2c2d7f-49ad-47c6-bbe2-f48db4e235e0-2026-05-12",
+          "date": "2026-05-12",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 151
+        }
+      ]
+    },
+    {
+      "id": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd",
+      "name": "Reading Books",
+      "desc": "Read at least 30 minutes daily",
+      "priority": "LOW",
+      "userId": "raju@gmail.com",
+      "habitLogs": [
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-15",
+          "date": "2026-04-15",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 1
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-16",
+          "date": "2026-04-16",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 2
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-17",
+          "date": "2026-04-17",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 3
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-18",
+          "date": "2026-04-18",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 4
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-19",
+          "date": "2026-04-19",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 5
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-20",
+          "date": "2026-04-20",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 6
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-21",
+          "date": "2026-04-21",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 7
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-22",
+          "date": "2026-04-22",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 8
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-23",
+          "date": "2026-04-23",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 9
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-24",
+          "date": "2026-04-24",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 10
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-25",
+          "date": "2026-04-25",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 11
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-26",
+          "date": "2026-04-26",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 12
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-27",
+          "date": "2026-04-27",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 13
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-28",
+          "date": "2026-04-28",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 14
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-29",
+          "date": "2026-04-29",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 15
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-04-30",
+          "date": "2026-04-30",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 16
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-01",
+          "date": "2026-05-01",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 17
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-02",
+          "date": "2026-05-02",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 18
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-03",
+          "date": "2026-05-03",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 19
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-04",
+          "date": "2026-05-04",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 20
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-05",
+          "date": "2026-05-05",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 21
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-06",
+          "date": "2026-05-06",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 22
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-07",
+          "date": "2026-05-07",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 23
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-08",
+          "date": "2026-05-08",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 24
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-09",
+          "date": "2026-05-09",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 25
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-10",
+          "date": "2026-05-10",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 26
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-11",
+          "date": "2026-05-11",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 27
+        },
+        {
+          "habitLogId": "f8fe62d0-aed1-4cd0-93dc-d9ba38f5b3bd-2026-05-12",
+          "date": "2026-05-12",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 28
+        }
+      ]
+    },
+    {
+      "id": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a",
+      "name": "Meditation",
+      "desc": "meditate for 5 minutes ",
+      "priority": "MEDIUM",
+      "userId": "raju@gmail.com",
+      "habitLogs": [
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-19",
+          "date": "2026-03-19",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 1
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-20",
+          "date": "2026-03-20",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 2
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-21",
+          "date": "2026-03-21",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 3
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-22",
+          "date": "2026-03-22",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 4
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-23",
+          "date": "2026-03-23",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 5
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-24",
+          "date": "2026-03-24",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 6
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-25",
+          "date": "2026-03-25",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 7
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-26",
+          "date": "2026-03-26",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 8
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-27",
+          "date": "2026-03-27",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 9
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-28",
+          "date": "2026-03-28",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 10
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-29",
+          "date": "2026-03-29",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 11
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-30",
+          "date": "2026-03-30",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 12
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-03-31",
+          "date": "2026-03-31",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 13
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-01",
+          "date": "2026-04-01",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 14
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-02",
+          "date": "2026-04-02",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 15
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-03",
+          "date": "2026-04-03",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 16
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-04",
+          "date": "2026-04-04",
+          "status": "DONE",
+          "currentStreakDay": 13,
+          "dayCount": 17
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-05",
+          "date": "2026-04-05",
+          "status": "DONE",
+          "currentStreakDay": 14,
+          "dayCount": 18
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-06",
+          "date": "2026-04-06",
+          "status": "DONE",
+          "currentStreakDay": 15,
+          "dayCount": 19
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-07",
+          "date": "2026-04-07",
+          "status": "DONE",
+          "currentStreakDay": 16,
+          "dayCount": 20
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-08",
+          "date": "2026-04-08",
+          "status": "DONE",
+          "currentStreakDay": 17,
+          "dayCount": 21
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-09",
+          "date": "2026-04-09",
+          "status": "DONE",
+          "currentStreakDay": 18,
+          "dayCount": 22
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-10",
+          "date": "2026-04-10",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 23
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-11",
+          "date": "2026-04-11",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 24
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-12",
+          "date": "2026-04-12",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 25
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-13",
+          "date": "2026-04-13",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 26
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-14",
+          "date": "2026-04-14",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 27
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-15",
+          "date": "2026-04-15",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 28
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-16",
+          "date": "2026-04-16",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 29
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-17",
+          "date": "2026-04-17",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 30
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-18",
+          "date": "2026-04-18",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 31
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-19",
+          "date": "2026-04-19",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 32
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-20",
+          "date": "2026-04-20",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 33
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-21",
+          "date": "2026-04-21",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 34
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-22",
+          "date": "2026-04-22",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 35
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-23",
+          "date": "2026-04-23",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 36
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-24",
+          "date": "2026-04-24",
+          "status": "DONE",
+          "currentStreakDay": 4,
+          "dayCount": 37
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-25",
+          "date": "2026-04-25",
+          "status": "DONE",
+          "currentStreakDay": 5,
+          "dayCount": 38
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-26",
+          "date": "2026-04-26",
+          "status": "DONE",
+          "currentStreakDay": 6,
+          "dayCount": 39
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-27",
+          "date": "2026-04-27",
+          "status": "DONE",
+          "currentStreakDay": 7,
+          "dayCount": 40
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-28",
+          "date": "2026-04-28",
+          "status": "DONE",
+          "currentStreakDay": 8,
+          "dayCount": 41
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-29",
+          "date": "2026-04-29",
+          "status": "DONE",
+          "currentStreakDay": 9,
+          "dayCount": 42
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-04-30",
+          "date": "2026-04-30",
+          "status": "DONE",
+          "currentStreakDay": 10,
+          "dayCount": 43
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-01",
+          "date": "2026-05-01",
+          "status": "DONE",
+          "currentStreakDay": 11,
+          "dayCount": 44
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-02",
+          "date": "2026-05-02",
+          "status": "DONE",
+          "currentStreakDay": 12,
+          "dayCount": 45
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-03",
+          "date": "2026-05-03",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 46
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-04",
+          "date": "2026-05-04",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 47
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-05",
+          "date": "2026-05-05",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 48
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-06",
+          "date": "2026-05-06",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 49
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-07",
+          "date": "2026-05-07",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 50
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-08",
+          "date": "2026-05-08",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 51
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-09",
+          "date": "2026-05-09",
+          "status": "DONE",
+          "currentStreakDay": 3,
+          "dayCount": 52
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-10",
+          "date": "2026-05-10",
+          "status": "RELAPSE",
+          "currentStreakDay": 0,
+          "dayCount": 53
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-11",
+          "date": "2026-05-11",
+          "status": "DONE",
+          "currentStreakDay": 1,
+          "dayCount": 54
+        },
+        {
+          "habitLogId": "64748fe8-2b90-465e-8e8c-4b5f8adebd6a-2026-05-12",
+          "date": "2026-05-12",
+          "status": "DONE",
+          "currentStreakDay": 2,
+          "dayCount": 55
+        }
+      ]
+    }
+  ]
+}

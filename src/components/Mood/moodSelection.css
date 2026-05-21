@@ -1,0 +1,15 @@
+.Mood-Log-Container{
+    background-color: #c4cae4;
+    border-radius: 15px;
+      display: grid;
+
+  /* responsive columns */
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+
+  gap: 16px;
+  padding: 15px;
+  width: 800px;
+}
+h3{
+    font-size: 30px;
+}

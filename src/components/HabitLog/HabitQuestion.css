@@ -1,0 +1,32 @@
+.answer-box{
+    display: flex;
+    background: linear-gradient(135deg, #b5c0f7, #c1a0e1);
+    border-radius: 15px;
+    border:1px solid purple;
+    padding: 10px;
+    margin:10px auto;
+    width: 300px;
+    justify-content: space-evenly
+}
+.answer img{
+    width: 70px;
+}
+.answer{
+    width:100px;
+    border-radius: 50%;
+     transition: transform 0.2s ease;
+    cursor: pointer;
+}
+.answer:hover{
+   transform: scale(1.15);
+}
+.answerText{
+    font-size: 20px;
+    padding: 10x;
+    font-weight: 500;
+    color:rgb(3, 85, 123);
+}
+.question-display{
+    width: 500px;
+    color:white;
+}
